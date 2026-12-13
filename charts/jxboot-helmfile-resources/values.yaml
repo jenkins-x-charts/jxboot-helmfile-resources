@@ -186,7 +186,7 @@ gc:
 
 versions:
   # jx is the version of the jx-boot image
-  jx: 3.17.138
+  jx: 3.17.141
 
   # updatebot is the version of the jx-updatebot image
   updatebot: 0.8.44

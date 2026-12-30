@@ -189,7 +189,7 @@ versions:
   jx: 3.17.161
 
   # updatebot is the version of the jx-updatebot image
-  updatebot: 0.8.47
+  updatebot: 0.8.48
 
 # JX Boot image configuration
 jxBoot:
